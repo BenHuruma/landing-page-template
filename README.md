@@ -1,6 +1,6 @@
 # Landing Page Template
 
-Responsive HTML/CSS landing page template for modern, lightweight websites.
+A responsive HTML and CSS landing page template for modern, lightweight websites.
 
 ## Features
 
